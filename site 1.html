@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GameVerse Store 🎮</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #0b0c10, #1f2833);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #45a29e;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+      letter-spacing: 3px;
+      text-shadow: 2px 2px #000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1f2833;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #66fcf1;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 1.2em;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #fff;
+      text-shadow: 0 0 10px #66fcf1;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: #fff;
+      text-align: center;
+      animation: fadeIn 2s ease-in;
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      text-shadow: 3px 3px 10px #000;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    .games-section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .games-section h2 {
+      color: #66fcf1;
+      margin-bottom: 30px;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .game-card {
+      background: #0b0c10;
+      border: 2px solid #45a29e;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .game-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #66fcf1;
+    }
+
+    .game-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .game-info {
+      padding: 15px;
+    }
+
+    .game-info h3 {
+      margin: 10px 0;
+      color: #66fcf1;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: #45a29e;
+      color: #0b0c10;
+      padding: 10px 15px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .download-btn:hover {
+      background: #66fcf1;
+      color: #000;
+    }
+
+    footer {
+      text-align: center;
+      background: #1f2833;
+      padding: 20px;
+      color: #aaa;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GameVerse Store</h1>
+  </header>
+
+  <nav>
+    <a href="#home">Início</a>
+    <a href="#jogos">Jogos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section class="hero" id="home">
+    <h2>Baixe os Melhores Jogos do Universo!</h2>
+    <p>Grátis, rápidos e cheios de aventura 🎮</p>
+  </section>
+
+  <section class="games-section" id="jogos">
+    <h2>🔥 Jogos em Destaque</h2>
+    <div class="games-grid">
+      <div class="game-card">
+        <img src="https://images.unsplash.com/photo-1606813902914-7f6a1b01a42e?auto=format&fit=crop&w=800&q=80" alt="Cyber Runner">
+        <div class="game-info">
+          <h3>Cyber Runner</h3>
+          <p>Corra pelas ruas futuristas e escape dos drones!</p>
+          <a href="#" class="download-btn">Baixar</a>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <img src="https://images.unsplash.com/photo-1606112219348-204d7d8b94ee?auto=format&fit=crop&w=800&q=80" alt="Zombie Survival">
+        <div class="game-info">
+          <h3>Zombie Survival</h3>
+          <p>Lute pela sobrevivência em um apocalipse zumbi.</p>
+          <a href="#" class="download-btn">Baixar</a>
+        </div>
+      </div>
+
+      <div class="game-card">
+        <img src="https://images.unsplash.com/photo-1619794552435-6b00c1e57c3c?auto=format&fit=crop&w=800&q=80" alt="Galactic Wars">
+        <div class="game-info">
+          <h3>Galactic Wars</h3>
+          <p>Batalhas espaciais incríveis e naves lendárias!</p>
+          <a href="#" class="download-btn">Baixar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <p>© 2025 GameVerse Store — Todos os direitos reservados</p>
+    <p>📧 contato@gameverse.com</p>
+  </footer>
+
+  <script>
+    // Animação simples de boas-vindas
+    document.addEventListener("DOMContentLoaded", () => {
+      console.log("Bem-vindo à GameVerse Store!");
+    });
+  </script>
+</body>
+</html>
